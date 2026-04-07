@@ -1,0 +1,5 @@
+{
+  "name": "HUDWG",
+  "description": "Analyseur intelligent de plans de lotissement DXF : extraction automatique des lots, équipements et calculs géométriques.",
+  "requestFramePermissions": []
+}
